@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.tmp/
+/chemkin-input/
+/run-new/
+/h2-check/
+*.yaml
+*.yml
+*.inp
+*.therm
+*.tran
+*.npz
+*.zip

@@ -1,0 +1,4 @@
+cantera==3.2.0
+numpy>=2.0,<3
+matplotlib>=3.9,<4
+ruamel.yaml>=0.18,<0.20
